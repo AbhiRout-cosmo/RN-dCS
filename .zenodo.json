@@ -1,7 +1,7 @@
 {
   "title": "RN-dCS: Code and data for isospectrality breaking of Reissner–Nordström quasinormal modes in dynamical Chern–Simons gravity",
   "upload_type": "software",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "license": "MIT",
   "creators": [
     {
