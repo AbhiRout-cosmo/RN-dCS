@@ -104,7 +104,6 @@ Orientation: scripts 01, 03 and 05 use $\varepsilon^{0123}=+1/\sqrt{-g}$. The pa
 | `08_zimmerman_mark_validation.py` | App. E | ZDM solver vs Zimmerman & Mark (2016), Fig. 10 | ~10 min |
 | `09_zdm_shift.py` | Sec. XI C | `data/zdm_shift.json`; $C_0=481.7$ | ~5 min |
 | `10_zdm_overtone.py` | Sec. XI C | `data/zdm_n1.json`; near-degenerate overtone | ~8 min |
-| `11_local_wkb_proxy.py` | App. D | local-WKB proxy values | seconds |
 | `12_shift_convergence.py` | Sec. XIV A, App. E | `data/shift_convergence.json`: $\beta\delta\omega$ vs $(\theta,S,N)$ and rotation pivot; $\le4\times10^{-5}$ | ~40 min |
 | `13_linearity_in_zeta.py` | App. E | `data/linearity_in_zeta.json`: 7-point fit in $1/\beta$ | ~15 min |
 | `14_reduced_vs_full_table.py` | Sec. VIII, App. E | `data/reduced_vs_full_table.json`: $l=2,4,6$; difference $\propto\beta^{-2}$ | ~20 min |
